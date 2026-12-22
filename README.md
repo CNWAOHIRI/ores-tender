@@ -1,5 +1,11 @@
 # Ores Tech · Tender
 
+<!-- ores-discovery-v1 -->
+Ores Tech · Screen procurement notices for deadlines and supplier eligibility gaps
+
+**Access** · Node.js module · [Agent instructions](SKILL.md) · [Ores Tech service catalog](https://github.com/CNWAOHIRI/ores-agent-pilot/blob/main/catalog.json)
+
+
 Screen tender notices against a supplier profile. Review the full notice and amendments before bidding.
 
 ## Local tests
