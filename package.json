@@ -1,0 +1,17 @@
+{
+  "name": "ores-tender",
+  "author": "Ores Tech",
+  "description": "Screen tender notices against a supplier profile. Review the full notice and amendments before bidding.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./tender/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.15",
+    "ipaddr.js": "^2.5.0",
+    "turndown": "^7.2.5"
+  }
+}
